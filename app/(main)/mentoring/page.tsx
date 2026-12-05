@@ -88,7 +88,7 @@ const programRoles = [
     details: [
       { term: 'Who', value: 'Women with typically 15+ years of experience; senior leaders welcome' },
       { term: 'Commitment', value: 'Six months, one session a month (at least an hour), a €50 membership fee with lifetime access to the community' },
-      { term: 'You gain', value: 'Deeper listening, coaching and relational leadership skills' },
+      { term: 'You gain', value: 'Deeper listening, coaching and relational leadership skills, peer mentoring sessions and expert workshops' },
       {
         term: 'Your circle',
         value: 'A local network of women from many fields who truly show up for each other',
