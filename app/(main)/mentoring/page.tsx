@@ -19,7 +19,7 @@ const differentiators = [
   {
     title: 'Six months of intentional growth',
     description:
-      'The core programme provides a structured six-month mentoring journey, with regular one-to-one sessions and support throughout the cohort.',
+      'The core program provides a structured six-month mentoring journey, with regular one-to-one sessions and support throughout the cohort.',
   },
   {
     title: 'More than the one-to-one relationship',
@@ -54,14 +54,14 @@ const fitPoints = [
   {
     title: 'You also want to give back.',
     description:
-      "Mentoring isn't only about what you receive. Many mentors join because they want to share what they've learned and contribute to someone else's growth. Thrive's programme is designed to create value for both mentees and mentors.",
+      "Mentoring isn't only about what you receive. Many mentors join because they want to share what they've learned and contribute to someone else's growth. Thrive's program is designed to create value for both mentees and mentors.",
   },
 ]
 
 const MENTEE_REGISTRATION_URL = 'https://www.thrivewithmentoring.com/mentee-munich'
 const MENTOR_REGISTRATION_URL = 'https://www.thrivewithmentoring.com/mentor-munich'
 
-const programmeRoles = [
+const programRoles = [
   {
     label: 'Grow',
     title: 'Join as a mentee',
@@ -78,7 +78,7 @@ const programmeRoles = [
     ],
     ctaText: 'Register as a mentee',
     ctaHref: MENTEE_REGISTRATION_URL,
-    secondaryText: 'About the programme on Thrive',
+    secondaryText: 'About the program on Thrive',
     secondaryHref: 'https://www.thrivewithmentoring.com/join-thrive',
   },
   {
@@ -97,7 +97,7 @@ const programmeRoles = [
     ],
     ctaText: 'Register as a mentor',
     ctaHref: MENTOR_REGISTRATION_URL,
-    secondaryText: 'About the mentor role on Thrive',
+    secondaryText: 'About the program on Thrive',
     secondaryHref: 'https://www.thrivewithmentoring.com/join-thrive',
   },
 ]
@@ -224,7 +224,7 @@ export default function MentoringPage() {
               <div className="mt-6 space-y-4 text-stone-600 text-lg leading-relaxed text-pretty">
                 <p>
                   Earlier in my career, I was fortunate to design and build internal mentoring
-                  programmes in the organizations where I worked.
+                  programs in the organizations where I worked.
                 </p>
                 <p>
                   I loved creating the conditions for people to find the right person to learn
@@ -305,7 +305,7 @@ export default function MentoringPage() {
             </p>
             <p>
               Thrive is a global non-profit that connects women with experienced mentors through
-              structured six-month mentoring programmes, alongside learning events, community and
+              structured six-month mentoring programs, alongside learning events, community and
               a network that continues beyond the individual mentoring relationship. Thrive
               currently has a presence in 20+ cities and has facilitated more than 1,700
               one-to-one mentoring relationships.
@@ -428,7 +428,7 @@ export default function MentoringPage() {
 
           {/* Mentee & mentor */}
           <div className="grid md:grid-cols-2 gap-6 md:gap-8">
-            {programmeRoles.map((role) => (
+            {programRoles.map((role) => (
               <div
                 key={role.label}
                 className="flex flex-col bg-stone-50 rounded-sm p-8 md:p-10 border-t-2 border-primary-600"
