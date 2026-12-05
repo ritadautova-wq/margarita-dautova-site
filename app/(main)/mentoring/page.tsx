@@ -264,7 +264,18 @@ export default function MentoringPage() {
               A community where women grow through each other.
             </h2>
             <div className="mt-6 space-y-4 text-stone-600 text-lg leading-relaxed text-pretty">
-              <p>In 2025, I joined Thrive with Mentoring as a volunteer Cohort Leader in Munich.</p>
+              <p>
+                In 2025, I joined{' '}
+                <a
+                  href="https://www.thrivewithmentoring.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-600 underline underline-offset-4 hover:text-primary-700 transition-colors"
+                >
+                  Thrive with Mentoring
+                </a>{' '}
+                as a volunteer Cohort Leader in Munich.
+              </p>
               <p>In 2026, we launched our first Munich cohort.</p>
             </div>
           </div>
