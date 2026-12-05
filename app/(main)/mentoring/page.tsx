@@ -1,5 +1,6 @@
 import { Metadata } from 'next'
 import Image from 'next/image'
+import Link from 'next/link'
 import Container from '@/components/Container'
 import { generateBreadcrumbSchema } from '@/lib/schema'
 
@@ -549,6 +550,15 @@ export default function MentoringPage() {
           <p className="mt-8 font-serif text-xl md:text-2xl text-stone-50 italic">
             That&apos;s why mentoring matters to me.
           </p>
+          <div className="mt-10">
+            <Link
+              href="https://cal.com/margarita-dautova-odapxj/30min?overlayCalendar=true"
+              className="inline-flex items-center justify-center px-8 py-4 font-medium bg-white text-primary-700 hover:bg-stone-100 transition-all duration-300"
+            >
+              Book a call to know more
+            </Link>
+          </div>
+          <p className="mt-5 text-sm text-stone-400">30 minutes · Online · No preparation required</p>
         </Container>
       </section>
     </>
