@@ -70,8 +70,8 @@ const programRoles = [
       "For women who are ready to grow with intention — whether you're stepping into a bigger role, changing direction or building something of your own. You'll be matched with an experienced mentor and set the agenda for your own growth.",
     details: [
       { term: 'Who', value: 'Women with typically 5+ years of professional experience' },
-      { term: 'Commitment', value: 'Six months, one session a month (at least an hour), a €200 membership fee with lifetime access to the community' },
-      { term: 'Includes', value: 'Your mentor match, launch and community events, Thrive certificate' },
+      { term: 'Commitment', value: 'Six months, a €200 membership fee with lifetime access to the community' },
+      { term: 'Includes', value: '6 mentoring sessions with an experienced mentor supporting you on your goal, launch and community events, Thrive certificate' },
       {
         term: 'Your circle',
         value: 'Generous, smart, lively women from many fields — right here in Munich',
