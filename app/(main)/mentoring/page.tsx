@@ -373,8 +373,8 @@ export default function MentoringPage() {
             <div className="lg:col-span-2">
               <div className="relative aspect-[3/4] max-w-sm mx-auto overflow-hidden bg-stone-100 rounded-sm">
                 <Image
-                  src="/images/mentoring-portrait-badge.jpg"
-                  alt="Margarita Dautova wearing a Cohort Lead / Mentee name badge at a Thrive with Mentoring event"
+                  src="/images/mentoring-cohort-mentor-pair.jpg"
+                  alt="Margarita Dautova with a mentor in front of a Thrive with Mentoring banner at a Munich cohort event"
                   fill
                   className="object-cover"
                   sizes="(min-width: 1024px) 30vw, 60vw"
