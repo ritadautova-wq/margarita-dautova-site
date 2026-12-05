@@ -58,8 +58,8 @@ const fitPoints = [
   },
 ]
 
-const PRE_REGISTRATION_URL =
-  'https://docs.google.com/forms/d/e/1FAIpQLScebtR84oEEeAQ90QpKluftO-vzlwYsL0K3SHOmlPqzEScNNg/viewform'
+const MENTEE_REGISTRATION_URL = 'https://www.thrivewithmentoring.com/mentee-munich'
+const MENTOR_REGISTRATION_URL = 'https://www.thrivewithmentoring.com/mentor-munich'
 
 const programmeRoles = [
   {
@@ -76,8 +76,8 @@ const programmeRoles = [
         value: 'Generous, smart, lively women from many fields — right here in Munich',
       },
     ],
-    ctaText: 'Pre-register as a mentee',
-    ctaHref: PRE_REGISTRATION_URL,
+    ctaText: 'Register as a mentee',
+    ctaHref: MENTEE_REGISTRATION_URL,
     secondaryText: 'About the programme on Thrive',
     secondaryHref: 'https://www.thrivewithmentoring.com/join-thrive',
   },
@@ -95,8 +95,8 @@ const programmeRoles = [
         value: 'A local network of women from many fields who truly show up for each other',
       },
     ],
-    ctaText: 'Pre-register as a mentor',
-    ctaHref: PRE_REGISTRATION_URL,
+    ctaText: 'Register as a mentor',
+    ctaHref: MENTOR_REGISTRATION_URL,
     secondaryText: 'About the mentor role on Thrive',
     secondaryHref: 'https://www.thrivewithmentoring.com/join-thrive',
   },
@@ -418,11 +418,7 @@ export default function MentoringPage() {
               Three ways to be part of this.
             </h2>
             <p className="mt-5 text-stone-600 text-lg leading-relaxed text-pretty">
-              We&apos;re preparing the 2027 Munich cohort. Join the pre-registration list and
-              we&apos;ll contact you in November 2026 with the next steps.
-            </p>
-            <p className="mt-2 text-sm text-stone-400 italic">
-              No commitment — just an early place in the conversation.
+              The 2027 Munich cohort launches on 21 April 2027. Registration is now open.
             </p>
             <p className="mt-6 font-serif text-xl text-stone-900 italic text-pretty">
               Whichever side you join, you also gain a circle: women from many fields, in your
