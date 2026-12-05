@@ -237,8 +237,8 @@ export default function MentoringPage() {
             <div className="lg:col-span-2">
               <div className="relative aspect-[3/4] max-w-sm mx-auto overflow-hidden bg-stone-100 rounded-sm">
                 <Image
-                  src="/images/mentoring-word-chocolates.jpg"
-                  alt="A box of chocolates each labeled with a word like Confidence, Clarity, Courage and Growth, with a note reading 'Pick the word (chocolate) you need most right now'"
+                  src="/images/mentoring-celebration-confetti.jpg"
+                  alt="A raised glass of sparkling wine above a confetti-covered floor with gold balloons at a celebration"
                   fill
                   className="object-cover"
                   sizes="(min-width: 1024px) 30vw, 60vw"
