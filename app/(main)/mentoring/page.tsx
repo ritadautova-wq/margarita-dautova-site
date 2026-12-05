@@ -19,7 +19,7 @@ const differentiators = [
   {
     title: 'Six months of intentional growth',
     description:
-      'The core programme provides a structured six-month mentoring journey, with regular one-to-one sessions and support throughout the cohort.',
+      'The core program provides a structured six-month mentoring journey, with regular one-to-one sessions and support throughout the cohort.',
   },
   {
     title: 'More than the one-to-one relationship',
@@ -54,14 +54,14 @@ const fitPoints = [
   {
     title: 'You also want to give back.',
     description:
-      "Mentoring isn't only about what you receive. Many mentors join because they want to share what they've learned and contribute to someone else's growth. Thrive's programme is designed to create value for both mentees and mentors.",
+      "Mentoring isn't only about what you receive. Many mentors join because they want to share what they've learned and contribute to someone else's growth. Thrive's program is designed to create value for both mentees and mentors.",
   },
 ]
 
-const PRE_REGISTRATION_URL =
-  'https://docs.google.com/forms/d/e/1FAIpQLScebtR84oEEeAQ90QpKluftO-vzlwYsL0K3SHOmlPqzEScNNg/viewform'
+const MENTEE_REGISTRATION_URL = 'https://www.thrivewithmentoring.com/mentee-munich'
+const MENTOR_REGISTRATION_URL = 'https://www.thrivewithmentoring.com/mentor-munich'
 
-const programmeRoles = [
+const programRoles = [
   {
     label: 'Grow',
     title: 'Join as a mentee',
@@ -76,10 +76,8 @@ const programmeRoles = [
         value: 'Generous, smart, lively women from many fields — right here in Munich',
       },
     ],
-    ctaText: 'Pre-register as a mentee',
-    ctaHref: PRE_REGISTRATION_URL,
-    secondaryText: 'About the programme on Thrive',
-    secondaryHref: 'https://www.thrivewithmentoring.com/join-thrive',
+    ctaText: 'Register as a mentee',
+    ctaHref: MENTEE_REGISTRATION_URL,
   },
   {
     label: 'Give',
@@ -95,10 +93,8 @@ const programmeRoles = [
         value: 'A local network of women from many fields who truly show up for each other',
       },
     ],
-    ctaText: 'Pre-register as a mentor',
-    ctaHref: PRE_REGISTRATION_URL,
-    secondaryText: 'About the mentor role on Thrive',
-    secondaryHref: 'https://www.thrivewithmentoring.com/join-thrive',
+    ctaText: 'Register as a mentor',
+    ctaHref: MENTOR_REGISTRATION_URL,
   },
 ]
 
@@ -224,7 +220,7 @@ export default function MentoringPage() {
               <div className="mt-6 space-y-4 text-stone-600 text-lg leading-relaxed text-pretty">
                 <p>
                   Earlier in my career, I was fortunate to design and build internal mentoring
-                  programmes in the organizations where I worked.
+                  programs in the organizations where I worked.
                 </p>
                 <p>
                   I loved creating the conditions for people to find the right person to learn
@@ -241,8 +237,8 @@ export default function MentoringPage() {
             <div className="lg:col-span-2">
               <div className="relative aspect-[3/4] max-w-sm mx-auto overflow-hidden bg-stone-100 rounded-sm">
                 <Image
-                  src="/images/mentoring-word-chocolates.jpg"
-                  alt="A box of chocolates each labeled with a word like Confidence, Clarity, Courage and Growth, with a note reading 'Pick the word (chocolate) you need most right now'"
+                  src="/images/mentoring-celebration-confetti.jpg"
+                  alt="A raised glass of sparkling wine above a confetti-covered floor with gold balloons at a celebration"
                   fill
                   className="object-cover"
                   sizes="(min-width: 1024px) 30vw, 60vw"
@@ -264,7 +260,18 @@ export default function MentoringPage() {
               A community where women grow through each other.
             </h2>
             <div className="mt-6 space-y-4 text-stone-600 text-lg leading-relaxed text-pretty">
-              <p>In 2025, I joined Thrive with Mentoring as a volunteer Cohort Leader in Munich.</p>
+              <p>
+                In 2025, I joined{' '}
+                <a
+                  href="https://www.thrivewithmentoring.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary-600 underline underline-offset-4 hover:text-primary-700 transition-colors"
+                >
+                  Thrive with Mentoring
+                </a>{' '}
+                as a volunteer Cohort Leader in Munich.
+              </p>
               <p>In 2026, we launched our first Munich cohort.</p>
             </div>
           </div>
@@ -294,7 +301,7 @@ export default function MentoringPage() {
             </p>
             <p>
               Thrive is a global non-profit that connects women with experienced mentors through
-              structured six-month mentoring programmes, alongside learning events, community and
+              structured six-month mentoring programs, alongside learning events, community and
               a network that continues beyond the individual mentoring relationship. Thrive
               currently has a presence in 20+ cities and has facilitated more than 1,700
               one-to-one mentoring relationships.
@@ -362,8 +369,8 @@ export default function MentoringPage() {
             <div className="lg:col-span-2">
               <div className="relative aspect-[3/4] max-w-sm mx-auto overflow-hidden bg-stone-100 rounded-sm">
                 <Image
-                  src="/images/mentoring-portrait-badge.jpg"
-                  alt="Margarita Dautova wearing a Cohort Lead / Mentee name badge at a Thrive with Mentoring event"
+                  src="/images/mentoring-cohort-mentor-pair.jpg"
+                  alt="Margarita Dautova with a mentor in front of a Thrive with Mentoring banner at a Munich cohort event"
                   fill
                   className="object-cover"
                   sizes="(min-width: 1024px) 30vw, 60vw"
@@ -407,21 +414,27 @@ export default function MentoringPage() {
               Three ways to be part of this.
             </h2>
             <p className="mt-5 text-stone-600 text-lg leading-relaxed text-pretty">
-              We&apos;re preparing the 2027 Munich cohort. Join the pre-registration list and
-              we&apos;ll contact you in November 2026 with the next steps.
-            </p>
-            <p className="mt-2 text-sm text-stone-400 italic">
-              No commitment — just an early place in the conversation.
+              The 2027 Munich cohort launches on 21 April 2027. Registration is now open.
             </p>
             <p className="mt-6 font-serif text-xl text-stone-900 italic text-pretty">
               Whichever side you join, you also gain a circle: women from many fields, in your
               own city, who believe in supporting each other.
             </p>
+            <p className="mt-5">
+              <a
+                href="https://www.thrivewithmentoring.com/join-thrive"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-600 font-medium hover:text-primary-700 transition-colors"
+              >
+                About the program on Thrive →
+              </a>
+            </p>
           </div>
 
           {/* Mentee & mentor */}
           <div className="grid md:grid-cols-2 gap-6 md:gap-8">
-            {programmeRoles.map((role) => (
+            {programRoles.map((role) => (
               <div
                 key={role.label}
                 className="flex flex-col bg-stone-50 rounded-sm p-8 md:p-10 border-t-2 border-primary-600"
@@ -447,7 +460,7 @@ export default function MentoringPage() {
                   ))}
                 </dl>
 
-                <div className="mt-auto pt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+                <div className="mt-auto pt-8">
                   <a
                     href={role.ctaHref}
                     target="_blank"
@@ -458,14 +471,6 @@ export default function MentoringPage() {
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
-                  </a>
-                  <a
-                    href={role.secondaryHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-primary-600 font-medium hover:text-primary-700 transition-colors"
-                  >
-                    {role.secondaryText} →
                   </a>
                 </div>
               </div>
