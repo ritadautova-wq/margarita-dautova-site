@@ -70,7 +70,7 @@ const programRoles = [
       "For women who are ready to grow with intention — whether you're stepping into a bigger role, changing direction or building something of your own. You'll be matched with an experienced mentor and set the agenda for your own growth.",
     details: [
       { term: 'Who', value: 'Women with typically 5+ years of professional experience' },
-      { term: 'Commitment', value: 'Six months, one session a month (at least an hour)' },
+      { term: 'Commitment', value: 'Six months, one session a month (at least an hour), a membership fee with lifetime access to the community' },
       { term: 'Includes', value: 'Your mentor match, launch and community events, Thrive certificate' },
       {
         term: 'Your circle',
@@ -87,7 +87,7 @@ const programRoles = [
       "For experienced professionals who want to give back with depth. Share what you've learned, ask the questions that open new doors — and, as many mentors tell us, come away with fresh perspective and renewed purpose yourself.",
     details: [
       { term: 'Who', value: 'Women with typically 15+ years of experience; senior leaders welcome' },
-      { term: 'Commitment', value: 'Six months, one session a month (at least an hour)' },
+      { term: 'Commitment', value: 'Six months, one session a month (at least an hour), a membership fee with lifetime access to the community' },
       { term: 'You gain', value: 'Deeper listening, coaching and relational leadership skills' },
       {
         term: 'Your circle',
