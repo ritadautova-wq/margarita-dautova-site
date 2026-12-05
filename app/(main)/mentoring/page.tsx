@@ -78,8 +78,6 @@ const programRoles = [
     ],
     ctaText: 'Register as a mentee',
     ctaHref: MENTEE_REGISTRATION_URL,
-    secondaryText: 'About the program on Thrive',
-    secondaryHref: 'https://www.thrivewithmentoring.com/join-thrive',
   },
   {
     label: 'Give',
@@ -97,8 +95,6 @@ const programRoles = [
     ],
     ctaText: 'Register as a mentor',
     ctaHref: MENTOR_REGISTRATION_URL,
-    secondaryText: 'About the program on Thrive',
-    secondaryHref: 'https://www.thrivewithmentoring.com/join-thrive',
   },
 ]
 
@@ -424,6 +420,16 @@ export default function MentoringPage() {
               Whichever side you join, you also gain a circle: women from many fields, in your
               own city, who believe in supporting each other.
             </p>
+            <p className="mt-5">
+              <a
+                href="https://www.thrivewithmentoring.com/join-thrive"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary-600 font-medium hover:text-primary-700 transition-colors"
+              >
+                About the program on Thrive →
+              </a>
+            </p>
           </div>
 
           {/* Mentee & mentor */}
@@ -454,7 +460,7 @@ export default function MentoringPage() {
                   ))}
                 </dl>
 
-                <div className="mt-auto pt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+                <div className="mt-auto pt-8">
                   <a
                     href={role.ctaHref}
                     target="_blank"
@@ -465,14 +471,6 @@ export default function MentoringPage() {
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
-                  </a>
-                  <a
-                    href={role.secondaryHref}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-primary-600 font-medium hover:text-primary-700 transition-colors"
-                  >
-                    {role.secondaryText} →
                   </a>
                 </div>
               </div>
