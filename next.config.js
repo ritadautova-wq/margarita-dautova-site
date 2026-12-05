@@ -19,7 +19,8 @@ const nextConfig = {
       // Server Component payloads via inline <script> tags it injects itself;
       // without it, every page fails to hydrate. Verified needed by testing
       // the production build with a stricter policy first.
-      "script-src 'self' 'unsafe-inline'",
+      // React needs eval() for debugging in `next dev` only; never allow it in production.
+      `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : ''}`,
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: https://cdn-images-1.medium.com https://miro.medium.com",
       "font-src 'self' data:",
