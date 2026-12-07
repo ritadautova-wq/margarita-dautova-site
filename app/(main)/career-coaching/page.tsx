@@ -219,6 +219,11 @@ const testimonials = [
 
 const faqs = [
   {
+    question: 'Which program is right for me?',
+    answer:
+      'Career Transition Program: Choose this if you know you want to change direction, or are close to knowing, and you want a decision, a story and a search plan.\n\nCareer Clarity Program: Choose this if you feel something is off, or you are in a bigger life or identity transition, and you are not yet sure what you are looking for.',
+  },
+  {
     question: "What if I don't know what I want?",
     answer:
       "That's completely normal — and often exactly where coaching is most useful. You don't need a clear goal to start. We begin with what's true for you now, and clarity tends to build from there.",
@@ -247,6 +252,11 @@ const faqs = [
     question: 'Do you work with people from my profession?',
     answer:
       "Coaching is less about knowing the technical details of your job and more about understanding you, your situation, and the questions you're navigating. The coaching process can work across fields because the underlying questions — about direction, strengths, confidence, change, leadership or what comes next — are often highly transferable. That said, if industry experience matters to you, I've worked with professionals across a wide range of sectors and professions, including SaaS, IT, sales, consultancy, HR, oil & gas, marketing, e-commerce, EdTech, education, hospitality, travel, pharma, and health & wellbeing. I don't need to be an expert in your specific field to coach you effectively. But I bring familiarity with different professional environments, which helps me understand the context you're working within.",
+  },
+  {
+    question: "What if I can't meet weekly?",
+    answer:
+      "The Career Transition Program is built for people who can meet weekly. If that isn't possible for you right now, let's talk about it on a free discovery call and see what fits, for example the Career Clarity Program, with 6 sessions over approximately 3 months.",
   },
   {
     question: 'What happens during the discovery call?',
@@ -763,7 +773,7 @@ export default function CareerCoachingPage() {
             {faqs.map((faq) => (
               <div key={faq.question} className="bg-white border border-stone-200 rounded-sm p-6">
                 <h3 className="font-medium text-stone-900 mb-3">{faq.question}</h3>
-                <p className="text-stone-600 leading-relaxed">{faq.answer}</p>
+                <p className="text-stone-600 leading-relaxed whitespace-pre-line">{faq.answer}</p>
               </div>
             ))}
           </div>
