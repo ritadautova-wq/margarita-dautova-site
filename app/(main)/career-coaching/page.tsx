@@ -289,7 +289,7 @@ export default function CareerCoachingPage() {
           <p className="py-2.5 text-center text-sm text-balance">
             <span className="font-semibold uppercase tracking-wider">New Year offer</span>
             <span className="text-primary-100">
-              {' '}· Career Transition Program · €800 until 11 January · 3&nbsp;places{' '}
+              {' '}· Career Transition Program · €800 until 6 January · 3&nbsp;places{' '}
             </span>
             <a
               href="#career-transition-program"
@@ -521,7 +521,7 @@ export default function CareerCoachingPage() {
                 </p>
                 <p className="mt-2 text-xs text-stone-500">No VAT charged — § 19 German VAT Act</p>
                 <p className="mt-3 text-sm text-stone-600 text-balance">
-                  Available until 11 January · Starts in January · 3 places only
+                  Available until 6 January · Starts in January · 3 places only
                 </p>
                 <Link
                   href="https://cal.com/margarita-dautova-odapxj/30min"
