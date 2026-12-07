@@ -16,7 +16,6 @@ interface ServiceCardProps {
   ctaText: string
   ctaHref: string
   footnote?: ReactNode
-  featured?: boolean
 }
 
 export default function ServiceCard({
@@ -34,16 +33,9 @@ export default function ServiceCard({
   ctaText,
   ctaHref,
   footnote,
-  featured = false,
 }: ServiceCardProps) {
   return (
-    <div
-      className={`relative h-full flex flex-col p-6 md:p-8 rounded-sm transition-all duration-300 ${
-        featured
-          ? 'bg-primary-50 border-2 border-primary-500 shadow-md'
-          : 'bg-white border border-neutral-200 hover:border-neutral-300 hover:shadow-sm'
-      }`}
-    >
+    <div className="h-full flex flex-col p-6 md:p-8 rounded-sm bg-stone-50 border-t-2 border-primary-600">
       <h3 className="font-serif text-heading-sm text-neutral-900">{title}</h3>
       {subtitle && <p className="mt-1 text-sm font-medium text-primary-600">{subtitle}</p>}
       <p className="mt-3 text-neutral-600">{description}</p>
@@ -93,8 +85,9 @@ export default function ServiceCard({
           <p className="text-xs font-medium tracking-wide uppercase text-neutral-500">{walkAway.heading}</p>
           <ul className="mt-3 space-y-2">
             {walkAway.items.map((item, index) => (
-              <li key={index} className="text-neutral-600">
-                • {item}
+              <li key={index} className="flex items-start gap-3">
+                <span className="mt-2 w-1.5 h-1.5 rounded-full bg-primary-400 flex-shrink-0" />
+                <span className="text-neutral-600">{item}</span>
               </li>
             ))}
           </ul>
@@ -123,7 +116,7 @@ export default function ServiceCard({
         <div className="mt-8">
           <Button
             href={ctaHref}
-            variant={featured ? 'primary' : 'secondary'}
+            variant="primary"
             className="w-full"
           >
             {ctaText}

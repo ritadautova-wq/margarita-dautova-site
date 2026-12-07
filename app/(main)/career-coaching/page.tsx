@@ -494,60 +494,58 @@ export default function CareerCoachingPage() {
 
       <section className="section-padding bg-white">
         <Container size="default">
-          <div id="career-transition-program" className="scroll-mt-24 mb-6 bg-primary-50 border-2 border-primary-500 rounded-sm shadow-md p-6 md:p-10 lg:p-12">
+          <div id="career-transition-program" className="scroll-mt-24 mb-6 bg-primary-700 text-white rounded-sm shadow-md p-6 md:p-10 lg:p-12">
             <div className="grid lg:grid-cols-5 gap-8 lg:gap-12">
               <div className="lg:col-span-3">
-                <p className="text-sm font-medium text-primary-600 uppercase tracking-wider mb-3">
+                <p className="text-sm font-medium text-primary-200 uppercase tracking-wider mb-3">
                   NEW YEAR OFFER · FIRST Launch · 3&nbsp;PLACES
                 </p>
-                <h2 className="font-serif text-heading-lg md:text-display text-stone-900 text-balance">
+                <h2 className="font-serif text-heading-lg md:text-display text-white text-balance">
                   Career Transition Program
                 </h2>
-                <p className="mt-3 font-serif text-xl italic text-stone-900 text-pretty">
+                <p className="mt-3 font-serif text-xl italic text-white text-pretty">
                   Start the year with a direction, a decision and a plan.
                 </p>
-                <p className="mt-5 text-stone-600 text-lg leading-relaxed text-pretty">
+                <p className="mt-5 text-primary-100 text-lg leading-relaxed text-pretty">
                   8 one-on-one sessions over 12 weeks, plus a Search review a month later. For
                   professionals who know it&apos;s time to change, and want a clear way to do it.
                 </p>
               </div>
 
-              <div className="lg:col-span-2 bg-white border border-stone-200 rounded-sm p-6 text-center self-start">
-                <p className="font-serif text-display text-stone-900">
+              <div className="lg:col-span-2 border border-white/25 bg-white/5 rounded-sm p-6 text-center self-start">
+                <p className="font-serif text-display text-white">
                   <span className="sr-only">Offer price </span>€800
                 </p>
-                <p className="mt-1 text-sm text-stone-500">
+                <p className="mt-1 text-sm text-primary-200">
                   regular price <s>€1,080</s>
                 </p>
-                <p className="mt-2 text-xs text-neutral-400">No VAT charged — § 19 German VAT Act</p>
-                <p className="mt-3 text-sm text-stone-600 text-balance">
+                <p className="mt-2 text-xs text-primary-200">No VAT charged — § 19 German VAT Act</p>
+                <p className="mt-3 text-sm text-primary-100 text-balance">
                   Available until 11 January · Starts in January · 3 places only
                 </p>
-                <Button
+                <Link
                   href="https://cal.com/margarita-dautova-odapxj/30min"
-                  variant="primary"
-                  size="lg"
-                  className="mt-6 w-full text-center"
+                  className="mt-6 inline-flex w-full items-center justify-center px-8 py-4 text-center font-medium bg-white text-primary-700 hover:bg-stone-100 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary-700"
                 >
                   Let&apos;s start with a conversation
-                </Button>
+                </Link>
               </div>
             </div>
 
-            <div className="mt-10 pt-10 border-t border-primary-200 grid md:grid-cols-2 gap-10">
+            <div className="mt-10 pt-10 border-t border-white/20 grid md:grid-cols-2 gap-10">
               {[
                 { heading: 'What you get', items: programIncludes },
                 { heading: "Where you'll be at the end", items: programOutcomes },
               ].map((list) => (
                 <div key={list.heading}>
-                  <h3 className="font-serif text-heading-sm text-stone-900">{list.heading}</h3>
+                  <h3 className="font-serif text-heading-sm text-white">{list.heading}</h3>
                   <ul className="mt-4 space-y-3">
                     {list.items.map((item) => (
                       <li key={item} className="flex items-start gap-3">
-                        <svg className="w-5 h-5 text-primary-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg className="w-5 h-5 text-primary-200 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                         </svg>
-                        <span className="text-stone-600">{item}</span>
+                        <span className="text-primary-100">{item}</span>
                       </li>
                     ))}
                   </ul>
@@ -555,49 +553,49 @@ export default function CareerCoachingPage() {
               ))}
             </div>
 
-            <details className="group mt-10 bg-white border border-stone-200 rounded-sm">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500">
-                <span className="font-serif text-heading-sm text-stone-900">
+            <details className="group mt-10 bg-white/5 border border-white/25 rounded-sm">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
+                <span className="font-serif text-heading-sm text-white">
                   See what we work on in each session
                 </span>
-                <svg className="w-5 h-5 text-primary-600 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <svg className="w-5 h-5 text-primary-200 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                 </svg>
               </summary>
-              <div className="border-t border-stone-200 p-5 md:p-6">
+              <div className="border-t border-white/20 p-5 md:p-6">
                 <ol className="space-y-5">
                   {programSessions.map((session, index) => (
                     <li key={session.title} className="flex items-start gap-3">
-                      <span className="w-6 flex-shrink-0 font-serif text-lg text-primary-600">
+                      <span className="w-6 flex-shrink-0 font-serif text-lg text-primary-200">
                         {index + 1}.
                       </span>
                       <div>
-                        <p className="font-bold text-stone-900">{session.title}</p>
-                        <p className="mt-1 text-stone-600 leading-relaxed">{session.description}</p>
-                        <p className="mt-1 italic text-stone-600">{session.result}</p>
+                        <p className="font-bold text-white">{session.title}</p>
+                        <p className="mt-1 text-primary-100 leading-relaxed">{session.description}</p>
+                        <p className="mt-1 italic text-primary-100">{session.result}</p>
                       </div>
                     </li>
                   ))}
                 </ol>
-                <p className="mt-6 pt-5 border-t border-stone-200 text-sm text-stone-500 text-pretty">
+                <p className="mt-6 pt-5 border-t border-white/20 text-sm text-primary-200 text-pretty">
                   The 2 weeks between sessions 5 and 6 are for your experiments. Between sessions
                   the work is small and specific.
                 </p>
               </div>
             </details>
 
-            <div className="mt-10 pt-10 border-t border-primary-200 grid md:grid-cols-2 gap-10">
+            <div className="mt-10 pt-10 border-t border-white/20 grid md:grid-cols-2 gap-10">
               <div>
-                <h3 className="font-serif text-heading-sm text-stone-900">How it works</h3>
-                <p className="mt-3 text-stone-600 leading-relaxed text-pretty">
+                <h3 className="font-serif text-heading-sm text-white">How it works</h3>
+                <p className="mt-3 text-primary-100 leading-relaxed text-pretty">
                   Every session starts with a clear result and ends with you writing your own
                   conclusion. Between sessions the work is small and specific. The program is built
                   for people who can meet weekly.
                 </p>
               </div>
               <div>
-                <h3 className="font-serif text-heading-sm text-stone-900">Why a launch price?</h3>
-                <p className="mt-3 text-stone-600 leading-relaxed text-pretty">
+                <h3 className="font-serif text-heading-sm text-white">Why a launch price?</h3>
+                <p className="mt-3 text-primary-100 leading-relaxed text-pretty">
                   This is the first run of the program. In return for the reduced price, I ask for
                   your honest feedback at the end.
                 </p>
@@ -634,7 +632,6 @@ export default function CareerCoachingPage() {
               ctaText="Let's start with a conversation"
               ctaHref="https://cal.com/margarita-dautova-odapxj/30min"
               footnote="A free discovery call comes first. After talking through your situation, we'll decide if we can work together and define a plan for the next sessions. Afterwards, I'll send you an invoice and we'll book your first session."
-              featured
             />
             <ServiceCard
               title="Direction Session"
