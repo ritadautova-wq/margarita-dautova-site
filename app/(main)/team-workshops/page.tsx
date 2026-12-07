@@ -108,7 +108,7 @@ const flowSteps = [
 ]
 
 const stats = [
-  '110+ professionals coached',
+  '120+ professionals coached',
   '20+ countries',
   '700+ coaching hours',
   '10 years in Talent & Leadership Development',

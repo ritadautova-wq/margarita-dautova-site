@@ -20,7 +20,7 @@ const credentialCards = [
   },
   {
     title: 'Coaching Hours',
-    value: '700+ coaching hours with 110+ professionals',
+    value: '700+ coaching hours with 120+ professionals',
     note: 'Individual and group coaching',
   },
   {
