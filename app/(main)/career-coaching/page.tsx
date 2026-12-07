@@ -512,20 +512,20 @@ export default function CareerCoachingPage() {
                 </p>
               </div>
 
-              <div className="lg:col-span-2 border border-white/25 bg-white/5 rounded-sm p-6 text-center self-start">
-                <p className="font-serif text-display text-white">
+              <div className="lg:col-span-2 bg-primary-50 rounded-sm p-6 text-center self-start">
+                <p className="font-serif text-display text-stone-900">
                   <span className="sr-only">Offer price </span>€800
                 </p>
-                <p className="mt-1 text-sm text-primary-200">
+                <p className="mt-1 text-sm text-stone-500">
                   regular price <s>€1,080</s>
                 </p>
-                <p className="mt-2 text-xs text-primary-200">No VAT charged — § 19 German VAT Act</p>
-                <p className="mt-3 text-sm text-primary-100 text-balance">
+                <p className="mt-2 text-xs text-stone-500">No VAT charged — § 19 German VAT Act</p>
+                <p className="mt-3 text-sm text-stone-600 text-balance">
                   Available until 11 January · Starts in January · 3 places only
                 </p>
                 <Link
                   href="https://cal.com/margarita-dautova-odapxj/30min"
-                  className="mt-6 inline-flex w-full items-center justify-center px-8 py-4 text-center font-medium bg-white text-primary-700 hover:bg-stone-100 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary-700"
+                  className="mt-6 inline-flex w-full items-center justify-center px-8 py-4 text-center font-medium bg-primary-700 text-white hover:bg-primary-800 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-700 focus-visible:ring-offset-2 focus-visible:ring-offset-primary-50"
                 >
                   Let&apos;s start with a conversation
                 </Link>
@@ -553,31 +553,31 @@ export default function CareerCoachingPage() {
               ))}
             </div>
 
-            <details className="group mt-10 bg-white/5 border border-white/25 rounded-sm">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
-                <span className="font-serif text-heading-sm text-white">
+            <details className="group mt-10 bg-primary-50 rounded-sm">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-300">
+                <span className="font-serif text-heading-sm text-stone-900">
                   See what we work on in each session
                 </span>
-                <svg className="w-5 h-5 text-primary-200 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <svg className="w-5 h-5 text-primary-600 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                 </svg>
               </summary>
-              <div className="border-t border-white/20 p-5 md:p-6">
+              <div className="border-t border-primary-200 p-5 md:p-6">
                 <ol className="space-y-5">
                   {programSessions.map((session, index) => (
                     <li key={session.title} className="flex items-start gap-3">
-                      <span className="w-6 flex-shrink-0 font-serif text-lg text-primary-200">
+                      <span className="w-6 flex-shrink-0 font-serif text-lg text-primary-600">
                         {index + 1}.
                       </span>
                       <div>
-                        <p className="font-bold text-white">{session.title}</p>
-                        <p className="mt-1 text-primary-100 leading-relaxed">{session.description}</p>
-                        <p className="mt-1 italic text-primary-100">{session.result}</p>
+                        <p className="font-bold text-stone-900">{session.title}</p>
+                        <p className="mt-1 text-stone-600 leading-relaxed">{session.description}</p>
+                        <p className="mt-1 italic text-stone-600">{session.result}</p>
                       </div>
                     </li>
                   ))}
                 </ol>
-                <p className="mt-6 pt-5 border-t border-white/20 text-sm text-primary-200 text-pretty">
+                <p className="mt-6 pt-5 border-t border-primary-200 text-sm text-stone-500 text-pretty">
                   The 2 weeks between sessions 5 and 6 are for your experiments. Between sessions
                   the work is small and specific.
                 </p>
