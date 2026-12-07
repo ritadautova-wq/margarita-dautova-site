@@ -5,9 +5,9 @@ import Container from '@/components/Container'
 import { generateBreadcrumbSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'Mentoring — Thrive with Mentoring, Munich',
+  title: 'Mentoring Program for Women in Munich',
   description:
-    "Why mentoring matters to Margarita Dautova, and her volunteer work as a Cohort Leader for Thrive with Mentoring's Munich community.",
+    'Join Thrive with Mentoring in Munich: a six-month mentoring program for women. Next cohort launches 21 April 2027. Registration is open.',
   alternates: { canonical: '/mentoring' },
 }
 
@@ -132,7 +132,7 @@ export default function MentoringPage() {
         <Container size="wide">
           <div className="text-center">
             <p className="text-sm font-medium text-primary-600 uppercase tracking-wider mb-3">
-              Mentoring
+              Mentoring program for women in Munich
             </p>
             <h1 className="font-serif text-display md:text-display-lg text-stone-900 text-balance md:whitespace-nowrap">
               You don&apos;t have to figure it all out alone.
@@ -380,7 +380,7 @@ export default function MentoringPage() {
             </div>
             <div className="lg:col-span-3">
               <h2 className="font-serif text-heading-lg md:text-display text-stone-900 text-balance">
-                The Munich cohort
+                The Munich mentoring program
               </h2>
               <div className="mt-6 space-y-4 text-stone-600 text-lg leading-relaxed text-pretty">
                 <p>There is something particularly special about meeting people in person.</p>
