@@ -8,9 +8,9 @@ import ServiceCard from '@/components/ServiceCard'
 import { generateFAQSchema, generateBreadcrumbSchema } from '@/lib/schema'
 
 export const metadata: Metadata = {
-  title: 'Career Coaching for Professionals in Transition',
+  title: 'Career Change Coaching in Munich (in English)',
   description:
-    'Career coaching for thoughtful professionals navigating career change, uncertainty, new roles, relocation or a sense that something no longer fits. ICF PCC-certified, Munich-based and working internationally.',
+    'Career change coaching in Munich, in English, for professionals who feel stuck, unsure or ready for something new. ICF PCC coach, sessions online.',
   alternates: { canonical: '/career-coaching' },
 }
 
