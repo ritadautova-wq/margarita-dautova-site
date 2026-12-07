@@ -256,7 +256,7 @@ const faqs = [
   {
     question: "What if I can't meet weekly?",
     answer:
-      "The Career Transition Program is built for people who can meet weekly. If that isn't possible for you right now, let's talk about it on a free discovery call and see what fits, for example the Career Clarity Program, with 6 sessions over approximately 3 months.",
+      "It doesn't have to be a blocker. I recommend meeting weekly for the first 3 sessions, and then we can continue weekly or every two weeks.\n\nThink of it like the gym: if you only go once a month, you won't see results. The same applies to coaching. You see results when you commit to meeting regularly.\n\nSick days and emergencies happen to everyone, so we stay flexible and can move a session. What matters is your commitment to consistency.",
   },
   {
     question: 'What happens during the discovery call?',
