@@ -44,12 +44,6 @@ export default function ServiceCard({
           : 'bg-white border border-neutral-200 hover:border-neutral-300 hover:shadow-sm'
       }`}
     >
-      {featured && (
-        <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-primary-500 text-white text-sm font-medium rounded-full">
-          Most Popular
-        </div>
-      )}
-
       <h3 className="font-serif text-heading-sm text-neutral-900">{title}</h3>
       {subtitle && <p className="mt-1 text-sm font-medium text-primary-600">{subtitle}</p>}
       <p className="mt-3 text-neutral-600">{description}</p>
