@@ -253,8 +253,8 @@ export default function ContactForm() {
           <option value="" disabled>
             Select an option
           </option>
-          <option value="ongoing">90-Day Clarity Through Transition</option>
-          <option value="single">Strategic Session</option>
+          <option value="ongoing">Career Clarity Program</option>
+          <option value="single">Direction Session</option>
           <option value="corporate">Workshops & Coaching for Organisations</option>
           <option value="question">Just a question</option>
           <option value="other">Other</option>

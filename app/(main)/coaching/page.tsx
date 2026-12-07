@@ -4,14 +4,14 @@ import Link from 'next/link'
 export const metadata: Metadata = {
   title: 'Career Coaching Services & Pricing — from €150',
   description:
-    '90-Day Clarity Through Transition (€720), 90-minute Strategic Sessions (€150), and workshops for organisations. English-language coaching, online.',
+    'Career Clarity Program (€720), 90-minute Direction Sessions (€150), and workshops for organisations. English-language coaching, online.',
   alternates: { canonical: '/coaching' },
 }
 
 const coachingFormats = [
   {
     id: 'ongoing',
-    title: '90-Day Clarity Through Transition',
+    title: 'Career Clarity Program',
     duration: '3 months',
     description:
       'For people in a meaningful transition who want to think clearly, decide intentionally, and move forward in a grounded way.',
@@ -44,11 +44,11 @@ This is not about fixing yourself or rushing into change. It's about clarity, in
   },
   {
     id: 'single',
-    title: 'Strategic Session',
+    title: 'Direction Session',
     duration: 'Focused thinking session',
     description:
       'For people who need to untangle one specific question, decision, or situation — and leave with clearer thinking.',
-    longDescription: `The Strategic Session is a one-time, contained coaching conversation designed for moments when you don't need a long process — but you do need space to think well.
+    longDescription: `The Direction Session is a one-time, contained coaching conversation designed for moments when you don't need a long process — but you do need space to think well.
 
 It's ideal if you're facing a concrete decision, feeling stuck in mental loops, or struggling to articulate what's actually going on — especially in a complex or international context.
 
@@ -127,12 +127,12 @@ const faqs = [
   {
     question: "What if I'm not sure which format is right for me?",
     answer:
-      "If you're at an early stage or have one specific question, a Strategic Session is often enough. If you're navigating a broader transition or need space to integrate change over time, the 90-day program offers deeper support. You're also welcome to start with a conversation and decide from there.",
+      "If you're at an early stage or have one specific question, a Direction Session is often enough. If you're navigating a broader transition or need space to integrate change over time, the Career Clarity Program offers deeper support. You're also welcome to start with a conversation and decide from there.",
   },
   {
     question: "How much does coaching cost?",
     answer:
-      "The 90-Day Clarity Through Transition program is €720, and a Strategic Session is €150. For organisation workshops and group coaching, pricing depends on the scope — get in touch for a custom proposal. I take a limited number of 1:1 clients at a time to ensure deep, thoughtful attention for everyone I work with.",
+      "The Career Clarity Program is €720, and a Direction Session is €150. For organisation workshops and group coaching, pricing depends on the scope — get in touch for a custom proposal. I take a limited number of 1:1 clients at a time to ensure deep, thoughtful attention for everyone I work with.",
   },
   {
     question: "How do online sessions work?",
@@ -142,12 +142,12 @@ const faqs = [
   {
     question: "Can I switch from one format to another?",
     answer:
-      "Yes. Many people start with a Strategic Session to explore a specific question, then move into the 90-Day program for deeper work. Or they complete the program and occasionally book strategic sessions afterward. We can always adjust.",
+      "Yes. Many people start with a Direction Session to explore a specific question, then move into the Career Clarity Program for deeper work. Or they complete the program and occasionally book Direction Sessions afterward. We can always adjust.",
   },
   {
     question: "What's your cancellation policy?",
     answer:
-      "Life happens. You can reschedule sessions with 24 hours' notice at no charge. For the 90-Day program, we can discuss pausing if circumstances change significantly.",
+      "Life happens. You can reschedule sessions with 24 hours' notice at no charge. For the Career Clarity Program, we can discuss pausing if circumstances change significantly.",
   },
   {
     question: "Is everything I share confidential?",
@@ -358,10 +358,10 @@ export default function CoachingPage() {
           </h2>
           <div className="mt-6 text-primary-100 text-lg max-w-2xl mx-auto space-y-4">
             <p>
-              If you're at an early stage or have one specific question, a Strategic Session is often enough.
+              If you're at an early stage or have one specific question, a Direction Session is often enough.
             </p>
             <p>
-              If you're navigating a broader transition or need space to integrate change over time, the 90-day program offers deeper support.
+              If you're navigating a broader transition or need space to integrate change over time, the Career Clarity Program offers deeper support.
             </p>
             <p className="text-white font-medium">
               You're also welcome to start with a conversation and decide from there.

@@ -71,12 +71,12 @@ export function generateProfessionalServiceSchema() {
     offers: [
       {
         '@type': 'Offer',
-        name: '90-Day Clarity Through Transition',
+        name: 'Career Clarity Program',
         description: '3-month thinking partnership for meaningful transitions — clarity, integration, and grounded next steps',
       },
       {
         '@type': 'Offer',
-        name: 'Strategic Session',
+        name: 'Direction Session',
         description: 'Focused thinking session to untangle one specific question, decision, or situation',
       },
     ],

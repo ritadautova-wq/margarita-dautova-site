@@ -14,6 +14,88 @@ export const metadata: Metadata = {
   alternates: { canonical: '/career-coaching' },
 }
 
+const programIncludes = [
+  '8 weekly sessions of 60 minutes, each with a named result',
+  'A Search review session about 4 weeks after the last one',
+  'A workbook that builds step by step, with no repeated questions',
+  'Email support between sessions',
+]
+
+const programOutcomes = [
+  'Your goal in one sentence',
+  'A clear picture of your strengths, interests, values and must-haves',
+  '2 to 3 directions chosen by your own criteria and tested with small real-world experiments',
+  'A decision you can explain',
+  'Your transition story, CV and LinkedIn aligned with the new direction',
+  'A search plan with a tracker and interview stories ready',
+]
+
+const programSessions = [
+  {
+    title: 'Define the goal',
+    description: 'We name where you want to go and where you start from.',
+    result: 'You leave with your goal in one sentence.',
+  },
+  {
+    title: 'Situation and ideal job',
+    description: 'We look at the gap between where you are and where you want to be, and sort what matters most in your next role.',
+    result: 'You leave with your values, conditions and dealbreakers.',
+  },
+  {
+    title: 'Strengths and interests',
+    description: 'We look at what you do well, what gives you energy and what you want to follow.',
+    result: 'You leave knowing which strengths you want to build on.',
+  },
+  {
+    title: 'Directions',
+    description: 'We turn your profile into possible directions and narrow them by your own criteria.',
+    result: 'You leave with 2 to 3 directions, each with a question to test.',
+  },
+  {
+    title: 'Design experiments',
+    description: 'We plan small, real-world experiments you can run in 2 weeks: conversations, trials, research.',
+    result: 'You leave with a plan for what to try and what to look for.',
+  },
+  {
+    title: 'Review and decide',
+    description: 'We look at what the experiments showed and choose a direction.',
+    result: 'You leave with a decision you can explain.',
+  },
+  {
+    title: 'Your story, CV and LinkedIn',
+    description: 'We turn the decision into a clear story and align your CV and LinkedIn with it.',
+    result: 'You leave ready to talk about your change with confidence.',
+  },
+  {
+    title: 'Search strategy and interviews',
+    description: 'We plan how you search, who you talk to and how you answer the hard questions.',
+    result: 'You leave with a search plan and interview stories ready.',
+  },
+  {
+    title: 'Search review (about 4 weeks later)',
+    description: 'We look at what is working in your search and adjust.',
+    result: 'You leave with the next steps for the coming weeks.',
+  },
+]
+
+const offerGuide = [
+  {
+    title: 'Career Transition Program',
+    description:
+      'Choose this if you know you want to change direction, or are close to knowing, and you want a decision, a story and a search plan.',
+  },
+  {
+    title: 'Career Clarity Program',
+    description:
+      'Choose this if you feel something is off, or you are in a bigger life or identity transition, and you are not yet sure what you are looking for.',
+  },
+  {
+    title: 'Direction Session',
+    description:
+      'Not sure which one? Start here. We look at your situation together and decide what fits. If you join the Career Transition Program within 14 days, the €150 is credited.',
+  },
+]
+
 const recognitionCards = [
   {
     title: 'Your role has changed',
@@ -191,8 +273,26 @@ export default function CareerCoachingPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
+      {/* New Year offer strip — mt-20 clears the fixed header */}
+      <div className="mt-20 bg-primary-700 text-white">
+        <Container size="default">
+          <p className="py-2.5 text-center text-sm text-balance">
+            <span className="font-semibold uppercase tracking-wider">New Year offer</span>
+            <span className="text-primary-100">
+              {' '}· Career Transition Program · €800 until 11 January · 3&nbsp;places{' '}
+            </span>
+            <a
+              href="#career-transition-program"
+              className="ml-2 whitespace-nowrap font-medium underline underline-offset-4 hover:text-primary-100 transition-colors"
+            >
+              See the offer →
+            </a>
+          </p>
+        </Container>
+      </div>
+
       {/* 1. Hero */}
-      <section className="pt-32 pb-16 md:pt-44 md:pb-28 bg-gradient-to-b from-stone-100/50 to-stone-50">
+      <section className="pt-10 pb-16 md:pt-16 md:pb-28 bg-gradient-to-b from-stone-100/50 to-stone-50">
         <Container size="default">
           <div className="grid lg:grid-cols-5 gap-12 lg:gap-16 items-center">
             <div className="lg:col-span-3 text-center lg:text-left">
@@ -363,16 +463,140 @@ export default function CareerCoachingPage() {
       </section>
 
       {/* 7. Ways to Work Together */}
-      <section className="section-padding bg-white">
+      {/* Which one is right for you */}
+      <section className="section-padding bg-stone-50">
         <Container size="default">
-          <div className="text-center max-w-3xl mx-auto mb-14">
+          <div className="text-center max-w-3xl mx-auto mb-10">
             <h2 className="font-serif text-heading-lg md:text-display text-stone-900 text-balance">
-              Choose the kind of support that fits where you are.
+              Which one is right for you?
             </h2>
           </div>
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-6">
+            {offerGuide.map((offer) => (
+              <div key={offer.title} className="p-6 md:p-7 bg-white border border-stone-200 rounded-sm">
+                <h3 className="font-serif text-lg text-stone-900">{offer.title}</h3>
+                <p className="mt-3 text-stone-600 leading-relaxed text-sm">{offer.description}</p>
+              </div>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      <section className="section-padding bg-white">
+        <Container size="default">
+          <div id="career-transition-program" className="scroll-mt-24 mb-6 bg-primary-50 border-2 border-primary-500 rounded-sm shadow-md p-6 md:p-10 lg:p-12">
+            <div className="grid lg:grid-cols-5 gap-8 lg:gap-12">
+              <div className="lg:col-span-3">
+                <p className="text-sm font-medium text-primary-600 uppercase tracking-wider mb-3">
+                  NEW YEAR OFFER · FIRST Launch · 3&nbsp;PLACES
+                </p>
+                <h2 className="font-serif text-heading-lg md:text-display text-stone-900 text-balance">
+                  Career Transition Program
+                </h2>
+                <p className="mt-3 font-serif text-xl italic text-stone-900 text-pretty">
+                  Start the year with a direction, a decision and a plan.
+                </p>
+                <p className="mt-5 text-stone-600 text-lg leading-relaxed text-pretty">
+                  8 one-on-one sessions over 12 weeks, plus a Search review a month later. For
+                  professionals who know it&apos;s time to change, and want a clear way to do it.
+                </p>
+              </div>
+
+              <div className="lg:col-span-2 bg-white border border-stone-200 rounded-sm p-6 text-center self-start">
+                <p className="font-serif text-display text-stone-900">
+                  <span className="sr-only">Offer price </span>€800
+                </p>
+                <p className="mt-1 text-sm text-stone-500">
+                  regular price <s>€1,080</s>
+                </p>
+                <p className="mt-2 text-xs text-neutral-400">No VAT charged — § 19 German VAT Act</p>
+                <p className="mt-3 text-sm text-stone-600 text-balance">
+                  Available until 11 January · Starts in January · 3 places only
+                </p>
+                <Button
+                  href="https://cal.com/margarita-dautova-odapxj/30min"
+                  variant="primary"
+                  size="lg"
+                  className="mt-6 w-full text-center"
+                >
+                  Let&apos;s start with a conversation
+                </Button>
+              </div>
+            </div>
+
+            <div className="mt-10 pt-10 border-t border-primary-200 grid md:grid-cols-2 gap-10">
+              {[
+                { heading: 'What you get', items: programIncludes },
+                { heading: "Where you'll be at the end", items: programOutcomes },
+              ].map((list) => (
+                <div key={list.heading}>
+                  <h3 className="font-serif text-heading-sm text-stone-900">{list.heading}</h3>
+                  <ul className="mt-4 space-y-3">
+                    {list.items.map((item) => (
+                      <li key={item} className="flex items-start gap-3">
+                        <svg className="w-5 h-5 text-primary-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                        </svg>
+                        <span className="text-stone-600">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+
+            <details className="group mt-10 bg-white border border-stone-200 rounded-sm">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 md:p-6 [&::-webkit-details-marker]:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-500">
+                <span className="font-serif text-heading-sm text-stone-900">
+                  See what we work on in each session
+                </span>
+                <svg className="w-5 h-5 text-primary-600 flex-shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                </svg>
+              </summary>
+              <div className="border-t border-stone-200 p-5 md:p-6">
+                <ol className="space-y-5">
+                  {programSessions.map((session, index) => (
+                    <li key={session.title} className="flex items-start gap-3">
+                      <span className="w-6 flex-shrink-0 font-serif text-lg text-primary-600">
+                        {index + 1}.
+                      </span>
+                      <div>
+                        <p className="font-bold text-stone-900">{session.title}</p>
+                        <p className="mt-1 text-stone-600 leading-relaxed">{session.description}</p>
+                        <p className="mt-1 italic text-stone-600">{session.result}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+                <p className="mt-6 pt-5 border-t border-stone-200 text-sm text-stone-500 text-pretty">
+                  The 2 weeks between sessions 5 and 6 are for your experiments. Between sessions
+                  the work is small and specific.
+                </p>
+              </div>
+            </details>
+
+            <div className="mt-10 pt-10 border-t border-primary-200 grid md:grid-cols-2 gap-10">
+              <div>
+                <h3 className="font-serif text-heading-sm text-stone-900">How it works</h3>
+                <p className="mt-3 text-stone-600 leading-relaxed text-pretty">
+                  Every session starts with a clear result and ends with you writing your own
+                  conclusion. Between sessions the work is small and specific. The program is built
+                  for people who can meet weekly.
+                </p>
+              </div>
+              <div>
+                <h3 className="font-serif text-heading-sm text-stone-900">Why a launch price?</h3>
+                <p className="mt-3 text-stone-600 leading-relaxed text-pretty">
+                  This is the first run of the program. In return for the reduced price, I ask for
+                  your honest feedback at the end.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="grid md:grid-cols-2 gap-6">
             <ServiceCard
-              title="90-Day Clarity Through Transition"
+              title="Career Clarity Program"
               subtitle="6 × 60-minute sessions · approximately 3 months"
               description="For people in a meaningful transition who want to think clearly, decide intentionally, and move forward in a grounded way."
               featuresHeading="What's included"
@@ -403,7 +627,7 @@ export default function CareerCoachingPage() {
               featured
             />
             <ServiceCard
-              title="Strategic Session"
+              title="Direction Session"
               subtitle="Focused thinking session"
               description="For people who need to untangle one specific question, decision, or situation — and leave with clearer thinking."
               useCases={{
@@ -424,7 +648,7 @@ export default function CareerCoachingPage() {
               idealFor="Career decisions, preparing for conversations, getting unstuck"
               price="€150"
               vatNote="No VAT charged — § 19 German VAT Act"
-              ctaText="Book a Strategic Session"
+              ctaText="Book a Direction Session"
               ctaHref="https://cal.com/margarita-dautova-odapxj/strategic-session"
               footnote={
                 <>
@@ -435,7 +659,7 @@ export default function CareerCoachingPage() {
                   >
                     discovery call
                   </Link>{' '}
-                  first. If we&apos;ve worked together before, feel free to book the Strategic Session
+                  first. If we&apos;ve worked together before, feel free to book the Direction Session
                   directly. I&apos;ll send you the preparation questionnaire shortly after.
                 </>
               }
