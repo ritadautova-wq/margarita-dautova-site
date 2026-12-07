@@ -273,8 +273,26 @@ export default function CareerCoachingPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
+      {/* New Year offer strip — mt-20 clears the fixed header */}
+      <div className="mt-20 bg-primary-700 text-white">
+        <Container size="default">
+          <p className="py-2.5 text-center text-sm text-balance">
+            <span className="font-semibold uppercase tracking-wider">New Year offer</span>
+            <span className="text-primary-100">
+              {' '}· Career Transition Program · €800 until 11 January · 3&nbsp;places{' '}
+            </span>
+            <a
+              href="#career-transition-program"
+              className="ml-2 whitespace-nowrap font-medium underline underline-offset-4 hover:text-primary-100 transition-colors"
+            >
+              See the offer →
+            </a>
+          </p>
+        </Container>
+      </div>
+
       {/* 1. Hero */}
-      <section className="pt-32 pb-16 md:pt-44 md:pb-28 bg-gradient-to-b from-stone-100/50 to-stone-50">
+      <section className="pt-10 pb-16 md:pt-16 md:pb-28 bg-gradient-to-b from-stone-100/50 to-stone-50">
         <Container size="default">
           <div className="grid lg:grid-cols-5 gap-12 lg:gap-16 items-center">
             <div className="lg:col-span-3 text-center lg:text-left">
@@ -315,26 +333,6 @@ export default function CareerCoachingPage() {
               </div>
               <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-primary-100/30 rounded-full blur-3xl -z-10" />
             </div>
-          </div>
-        </Container>
-      </section>
-
-      {/* New Year offer banner */}
-      <section className="bg-primary-50 border-y border-primary-200 py-6">
-        <Container size="default">
-          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-center md:text-left">
-            <div>
-              <p className="text-sm font-medium text-primary-600 uppercase tracking-wider">
-                New Year offer
-              </p>
-              <p className="mt-1 font-serif text-heading-sm text-stone-900">
-                Career Transition Program
-              </p>
-              <p className="mt-1 text-sm text-stone-600">€800 until 11 January · 3 places</p>
-            </div>
-            <Button href="#career-transition-program" variant="secondary">
-              See the offer
-            </Button>
           </div>
         </Container>
       </section>
