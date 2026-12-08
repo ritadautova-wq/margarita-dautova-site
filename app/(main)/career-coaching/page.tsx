@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 }
 
 const programIncludes = [
-  '8 weekly sessions of 60 minutes, each with a named result',
-  'A Search review session about 4 weeks after the last one',
+  '8 individual weekly sessions of 60 minutes, each with a named result',
+  'A review session about 4 weeks after the last one',
   'A workbook that builds step by step, with no repeated questions',
   'Email support between sessions',
 ]
@@ -507,7 +507,7 @@ export default function CareerCoachingPage() {
                   Start the year with a direction, a decision and a plan.
                 </p>
                 <p className="mt-5 text-primary-100 text-lg leading-relaxed text-pretty">
-                  8 one-on-one sessions over 12 weeks, plus a Search review a month later. For
+                  8 individual sessions over 12 weeks, plus a review a month later. For
                   professionals who know it&apos;s time to change, and want a clear way to do it.
                 </p>
               </div>
